@@ -2,6 +2,10 @@
 
 A Model Context Protocol (MCP) server implementation for Salesforce integration, allowing LLMs to interact with Salesforce data through SOQL queries and SOSL searches.
 
+<a href="https://glama.ai/mcp/servers/@ampcome-mcps/salesforce-mcp">
+  <img width="380" height="200" src="https://glama.ai/mcp/servers/@ampcome-mcps/salesforce-mcp/badge" alt="Salesforce Connector MCP server" />
+</a>
+
 ## Features
 
 - Execute SOQL (Salesforce Object Query Language) queries
@@ -43,4 +47,4 @@ To use this server with the Model Context Protocol, you need to configure it in 
 This server supports two authentication methods:
 
 - **OAuth (Recommended):** Set `SALESFORCE_ACCESS_TOKEN` and `SALESFORCE_INSTANCE_URL` as environment variables. 
-- **Username/Password (Legacy):** If `SALESFORCE_ACCESS_TOKEN` and `SALESFORCE_INSTANCE_URL` are not set, the server will fall back to using `SALESFORCE_USERNAME`, `SALESFORCE_PASSWORD`, and `SALESFORCE_SECURITY_TOKEN`. 
+- **Username/Password (Legacy):** If `SALESFORCE_ACCESS_TOKEN` and `SALESFORCE_INSTANCE_URL` are not set, the server will fall back to using `SALESFORCE_USERNAME`, `SALESFORCE_PASSWORD`, and `SALESFORCE_SECURITY_TOKEN`.
